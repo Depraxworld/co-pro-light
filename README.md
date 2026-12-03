@@ -2,7 +2,7 @@
 
 A minimalist desktop calendar and home sensor monitor powered by an **ESP32** and a **4.2" e-paper display**, housed in a parametric, support-free 3D-printed PLA enclosure.
 
-![Co-Pro Light front view](images/front.jpg)
+![Co-Pro Light front view](images/coprolight 2.jpeg)
 
 ## Features
 - **Monthly Calendar View:** ISO 8601 week numbers, highlighted current day, custom visual markers for operational tags, and upcoming events list.
