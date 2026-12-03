@@ -2,7 +2,7 @@
 
 A minimalist desktop calendar and home sensor monitor powered by an **ESP32** and a **4.2" e-paper display**, housed in a parametric, support-free 3D-printed PLA enclosure.
 
-![Co-Pro Light front view](images/coprolight 2.jpeg)
+![Co-Pro Light front view](<images/coprolight 2.jpeg>)
 
 ## Features
 - **Monthly Calendar View:** ISO 8601 week numbers, highlighted current day, custom visual markers for operational tags, and upcoming events list.
@@ -41,20 +41,19 @@ A minimalist desktop calendar and home sensor monitor powered by an **ESP32** an
 Plain text, one entry per line (`DD/MM` or `DD/MM/YY` followed by event text or tag):
 ```text
 03/12 Dentist appointment
-05/12/26 rest
+05/12/26 dayoff
+```
 
-3D Printed Enclosure (case/)
-The parametric case/copro_light_case.scad file includes dedicated print and test modes (stampa_scocca, stampa_coperchio, test_mascherina, test_tasto). Ready-to-print STL files are in case/stl/.
+## 3D Printed Enclosure (`case/`)
+The parametric `case/copro_light_case.scad` file includes dedicated print and test modes (`print_shell`, `print_lid`, `test_bezel`, `test_button`). Ready-to-print STL files are in `case/stl/`.
 
-Material: PLA (4 wall loops, 15% Gyroid infill)
+- **Material:** PLA (4 wall loops, 15% Gyroid infill)
+- **Supports:** Disabled for both parts
+- **Main shell (`shell.stl`):** printed face-down on the build plate (no brim required)
+- **Rear lid (`lid.stl`):** printed lying on its side (**5 mm outer brim** recommended)
+- **Assembly:** display and rear tactile switch are secured with hot glue; the lid hooks at the top and fastens from underneath with 2× M3 screws.
 
-Supports: Disabled for both parts
+![Co-Pro Light rear view](<images/coprolight 4.jpeg>)
 
-Main shell (shell.stl): printed face-down on the build plate (no brim required)
-
-Rear lid (lid.stl): printed lying on its side (5 mm outer brim recommended)
-
-Assembly: display and rear tactile switch are secured with hot glue; the lid hooks at the top and fastens from underneath with 2× M3 screws.
-
-License
+## License
 MIT
