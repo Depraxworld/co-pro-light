@@ -2,7 +2,7 @@
 
 A minimalist desktop calendar and home sensor monitor powered by an **ESP32** and a **4.2" e-paper display**, housed in a parametric, support-free 3D-printed PLA enclosure.
 
-![Co-Pro Light front view](<images/coprolight 2.jpeg>)
+<img src="images/coprolight%202.jpeg" alt="Co-Pro Light front view" width="350">
 
 ## Features
 - **Monthly Calendar View:** ISO 8601 week numbers, highlighted current day, custom visual markers for operational tags, and upcoming events list.
@@ -53,7 +53,7 @@ The parametric `case/copro_light_case.scad` file includes dedicated print and te
 - **Rear lid (`lid.stl`):** printed lying on its side (**5 mm outer brim** recommended)
 - **Assembly:** display and rear tactile switch are secured with hot glue; the lid hooks at the top and fastens from underneath with 2× M3 screws.
 
-![Co-Pro Light rear view](<images/coprolight 4.jpeg>)
+<img src="images/coprolight%204.jpeg" alt="Co-Pro Light rear view" width="350">
 
 ## License
 MIT
